@@ -1,0 +1,192 @@
+{
+  "switchToEnglish": "Switch to English",
+  "switchToUrdu": "Switch to Urdu",
+  "urduLanguage": "Urdu",
+  "heroCarousel": {
+    "slides": {
+      "admissions": {
+        "title": "Admissions Open",
+        "description": "Apply now for BS Commerce, BS Computer Science, D.Com, DBA, and FSc programs at GCMS Ghallanai. Limited seats available!",
+        "button": "Learn More",
+        "modalTitle": "Admissions Details",
+        "modalDescription": "Apply for BS Commerce, BS Computer Science, D.Com, DBA, and FSc programs. Limited seats available! Visit our campus for more info."
+      },
+      "about": {
+        "title": "About Us",
+        "description": "Government College of Management Sciences (GCMS) Ghallanai, Mohmand District, KPK – A hub of excellence in business and computer education.",
+        "button": "Learn More",
+        "modalTitle": "About GCMS Ghallanai",
+        "modalDescription": "GCMS Ghallanai provides quality education in business and computer sciences. Our faculty and staff are committed to excellence."
+      },
+      "achievements": {
+        "title": "Our Achievements",
+        "description": "GCMS Ghallanai continues to secure top positions in KPBTE exams and is recognized for academic excellence in the region.",
+        "button": "View Achievements",
+        "modalTitle": "Achievements",
+        "achievement1": "Top positions in KPBTE exams",
+        "achievement2": "Recognized for academic excellence",
+        "achievement3": "Active student community and clubs"
+      }
+    },
+    "goToSlide": "Go to slide {{number}}",
+    "close": "Close"
+  },
+  "principal": {
+    "heading": "Principal's Message",
+    "imageAlt": "Dr. Mian Wajahat Hussain - Principal of GCMS Ghallanai",
+    "name": "Dr. Mian Wajahat Hussain",
+    "position": "Principal, GCMS Ghallanai",
+    "welcome": "Welcome to <location>GCMS Ghallanai, District Mohmand</location>, a center of learning where curiosity, innovation, and excellence thrive. We are committed to developing <emphasis>skilled professionals, critical thinkers, and responsible leaders</emphasis> who are equipped to meet modern challenges and contribute positively to society.",
+    "education": "At <location>GCMS Ghallanai</location>, we believe in providing a holistic education that goes beyond textbooks and examinations. With our <emphasis>dedicated faculty and state-of-the-art facilities</emphasis> and a comprehensive curriculum, we ensure that every student receives a strong foundation for their future endeavors.",
+    "closing": "I warmly welcome all students and wish you a rewarding journey filled with discovery, growth, and success. Together, we will build a brighter future through education and excellence. Amen!"
+  },
+  "faculty": {
+    "heading": "Our Distinguished Faculty",
+    "subtitle": "Meet our experienced and dedicated educators committed to academic excellence",
+    "viewProfile": "View Profile",
+    "viewAll": "View All Faculty Members",
+    "members": {
+      "saz-wali-khan": {
+        "name": "Saz Wali Khan",
+        "position": "Assistant Professor",
+        "department": "Coordinator, BS Computer Science",
+        "qualification": "Master of Commerce",
+        "experience": "18 Years"
+      },
+      "hidayat-ullah": {
+        "name": "Dr. Hidayat Ullah",
+        "position": "Lecturer, Controller of Examinations, Coordinator for FSc CS",
+        "department": "Mathematics Department",
+        "qualification": "PhD in Mathematics",
+        "experience": "8 Years"
+      },
+      "muhammad-farooq": {
+        "name": "Muhammad Farooq",
+        "position": "Lecturer, In-charge of Biometric and MIS, BS Commerce Coordinator",
+        "department": "Management Sciences",
+        "qualification": "MS in Management Sciences",
+        "experience": "5 Years"
+      }
+    }
+  },
+  "shiningStars": {
+    "heading": "Shining Stars",
+    "subtitle": "Celebrating our exceptional achievers who have set new standards of excellence in KPBT&CE Peshawar examinations",
+    "names": ["حماد احمد", "عتیق الرحمٰن", "عرفان اللہ"],
+    "places": ["1st PLACE", "2nd PLACE", "3rd PLACE"]
+  },
+  "statistics": {
+    "heading": "Our Achievement Numbers",
+    "subtitle": "Growing stronger with each passing year",
+    "labels": ["Students Enrolled", "Library Books", "Expert Faculty"]
+  },
+  "sports": {
+    "heading": "Sports Activities at GCMS Ghallanai",
+    "subtitle": "Fostering physical excellence, discipline, and teamwork through competitive and recreational sports",
+    "viewAll": "View All Sports",
+    "cards": {
+      "volleyball": {
+        "name": "Volleyball",
+        "description": "Volleyball is one of the most popular sports among students here. GCMS Ghallanai has participated in several district-level volleyball tournaments, often finishing among the top teams.",
+        "imageAlt": "Volleyball team at GCMS Ghallanai"
+      },
+      "cricket": {
+        "name": "Cricket",
+        "description": "The cricket team is one of the strongest at GCMS Ghallanai, frequently winning district tournaments and producing outstanding players.",
+        "imageAlt": "Cricket team at GCMS Ghallanai"
+      }
+    },
+    "achievements": {
+      "heading": "Our Achievements",
+      "subtitle": "Celebrating the milestones and victories of GCMS Ghallanai athletes",
+      "items": {
+        "cricket": {
+          "sport": "Cricket",
+          "title": "District Champions",
+          "description": "GCMS Ghallanai cricket team achieved distinction in district-level tournaments."
+        },
+        "football": {
+          "sport": "Football",
+          "title": "Regional Winners",
+          "description": "The football team represented GCMS Ghallanai in inter-college events and secured top positions."
+        },
+        "volleyball": {
+          "sport": "Volleyball",
+          "title": "Strong Performers",
+          "description": "Volleyball is a leading sport at GCMS Ghallanai with active participation."
+        }
+      }
+    },
+    "facilities": {
+      "heading": "Sports Facilities",
+      "subtitle": "Supporting athletic growth with modern and well-equipped facilities",
+      "items": {
+        "ground": {
+          "name": "Sports Ground",
+          "description": "Multipurpose ground used for cricket, football, and athletics.",
+          "features": {
+            "cricketPitch": "Cricket Pitch",
+            "footballField": "Football Field",
+            "athleticsTrack": "Athletics Track"
+          }
+        },
+        "indoor": {
+          "name": "Indoor Facilities",
+          "description": "Indoor hall for multiple sports and training sessions.",
+          "features": {
+            "badmintonCourt": "Badminton Court",
+            "tableTennis": "Table Tennis",
+            "fitnessCenter": "Fitness Center"
+          }
+        },
+        "equipment": {
+          "name": "Equipment",
+          "description": "Standard sports gear provided for students.",
+          "features": {
+            "cricketKits": "Cricket Kits",
+            "footballGear": "Football Gear",
+            "volleyballNets": "Volleyball Nets"
+          }
+        }
+      }
+    },
+    "schedule": {
+      "heading": "Training Schedule",
+      "subtitle": "Structured practice sessions to enhance athletic skills and teamwork",
+      "practiceTime": "3:00 PM - 5:00 PM",
+      "columns": {
+        "day": "Day",
+        "time": "Time",
+        "sport": "Sport",
+        "venue": "Venue"
+      },
+      "sessions": {
+        "monday": {
+          "day": "Monday",
+          "sport": "Cricket",
+          "venue": "Main Ground"
+        },
+        "tuesday": {
+          "day": "Tuesday",
+          "sport": "Football",
+          "venue": "Football Field"
+        },
+        "wednesday": {
+          "day": "Wednesday",
+          "sport": "Volleyball",
+          "venue": "Main Ground"
+        },
+        "thursday": {
+          "day": "Thursday",
+          "sport": "Badminton",
+          "venue": "Indoor Hall"
+        },
+        "friday": {
+          "day": "Friday",
+          "sport": "Athletics",
+          "venue": "Track & Field"
+        }
+      }
+    }
+  }
+}

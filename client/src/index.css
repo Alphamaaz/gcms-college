@@ -1,0 +1,307 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(224, 71%, 36%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(217, 91%, 60%);
+  --secondary-foreground: hsl(211, 100%, 99%);
+  --accent: hsl(43, 96%, 56%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(20, 14.3%, 4.1%);
+  --radius: 0.5rem;
+  --success: hsl(142, 71%, 45%);
+  --success-foreground: hsl(0, 0%, 100%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(224, 71%, 36%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(217, 91%, 60%);
+  --secondary-foreground: hsl(211, 100%, 99%);
+  --accent: hsl(43, 96%, 56%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 0.5rem;
+  --success: hsl(142, 71%, 45%);
+  --success-foreground: hsl(0, 0%, 100%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+.urdu-content {
+  font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
+}
+
+.urdu-content p {
+  line-height: 2.4;
+}
+
+.urdu-content h1,
+.urdu-content h2,
+.urdu-content h3 {
+  line-height: 1.8;
+}
+
+@layer utilities {
+  /* Page Transition Animations */
+  .page-transition {
+    animation: pageTransition 0.5s ease-out;
+  }
+
+  .page-fade-in {
+    animation: pageFadeIn 0.8s ease-out;
+  }
+
+  .slide-up {
+    animation: slideUp 0.8s ease-out forwards;
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  .slide-up.delay-200 {
+    animation-delay: 0.2s;
+  }
+
+  .slide-up.delay-300 {
+    animation-delay: 0.3s;
+  }
+
+  .slide-up.delay-400 {
+    animation-delay: 0.4s;
+  }
+
+  .slide-up.delay-500 {
+    animation-delay: 0.5s;
+  }
+
+  .slide-up.delay-600 {
+    animation-delay: 0.6s;
+  }
+
+  .slide-up.delay-700 {
+    animation-delay: 0.7s;
+  }
+
+  .slide-up.delay-800 {
+    animation-delay: 0.8s;
+  }
+
+  .slide-up.delay-1000 {
+    animation-delay: 1.0s;
+  }
+
+  /* Existing animations */
+  .animate-marquee {
+    animation: marquee 20s linear infinite;
+  }
+
+  .animate-counter {
+    animation: countUp 2s ease-out;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(135deg, hsl(224, 71%, 36%) 0%, hsl(217, 91%, 60%) 100%);
+  }
+
+  /* Hover animations */
+  .hover-scale {
+    transition: transform 0.3s ease;
+  }
+
+  .hover-scale:hover {
+    transform: scale(1.05);
+  }
+
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+}
+
+/* Keyframe Animations */
+@keyframes pageTransition {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes countUp {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Smooth scrolling for better UX */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Loading animation for images */
+img {
+  transition: opacity 0.3s ease;
+}
+
+img[data-loading="true"] {
+  opacity: 0.5;
+}
+
+/* Button hover effects */
+button, .btn {
+  transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Navigation link hover effects */
+nav a {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: hsl(224, 71%, 36%);
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Form input animations */
+input, textarea, select {
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1);
+}
+
+/* Section dividers */
+.section-divider {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, hsl(224, 71%, 36%), hsl(217, 91%, 60%));
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, hsl(224, 71%, 36%) 0%, hsl(217, 91%, 60%) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Responsive animations */
+@media (prefers-reduced-motion: reduce) {
+  .slide-up,
+  .page-fade-in,
+  .page-transition {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .slide-up {
+    animation-duration: 0.6s;
+  }
+  
+  .page-fade-in {
+    animation-duration: 0.6s;
+  }
+}
+a {
+  text-decoration: none !important;
+}
+

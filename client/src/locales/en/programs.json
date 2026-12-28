@@ -1,0 +1,77 @@
+{
+  "switchToEnglish": "Switch to English",
+  "switchToUrdu": "Switch to Urdu",
+  "urduLanguage": "Urdu",
+  "academicPrograms": {
+    "heading": "Academic Programs",
+    "subtitle": "Discover excellence in education with our comprehensive range of programs designed for future leaders",
+    "learnMore": "Learn More",
+    "comingSoon": "Coming Soon",
+    "items": {
+      "fscCs": {
+        "duration": "2 Years",
+        "title": "Faculty of Science in Computer Science",
+        "description": "Foundation in computer science with emphasis on programming fundamentals and mathematics.",
+        "detailedDescription": "This program provides students with a strong foundation in computer science, covering programming, data structures, and mathematics. Students engage in practical labs and projects to develop critical problem-solving skills and prepare for advanced computing studies or careers in technology."
+      },
+      "dcom": {
+        "duration": "2 Years",
+        "title": "Diploma in Commerce",
+        "description": "Comprehensive commercial education covering accounting, business studies, and economics.",
+        "detailedDescription": "The Diploma in Commerce offers a thorough understanding of accounting principles, business management, and economic theory. Students gain practical skills through case studies, projects, and internships, equipping them for careers in finance, accounting, and business operations."
+      },
+      "dit": {
+        "duration": "1 Year",
+        "title": "Diploma in Information Technology",
+        "description": "Practical IT skills training including computer applications and basic programming.",
+        "detailedDescription": "The Diploma in IT equips students with practical skills in software applications, networking, and programming fundamentals. Hands-on projects and workshops ensure students are ready to enter the IT industry with confidence and practical experience."
+      },
+      "bsCs": {
+        "duration": "4 Years",
+        "title": "Bachelor of Science in Computer Science",
+        "description": "Advanced computing degree with software development, algorithms, and system design.",
+        "detailedDescription": "The BS in Computer Science provides an in-depth study of software development, algorithms, database systems, and system design. Students complete challenging projects and research work to prepare for high-level careers in technology, software engineering, and research."
+      },
+      "bsCommerce": {
+        "duration": "4 Years",
+        "title": "Bachelor of Science in Commerce",
+        "description": "Advanced business and commerce education with specializations in finance and management.",
+        "detailedDescription": "BS Commerce focuses on finance, management, and business strategy. Students explore accounting, economics, and entrepreneurship through case studies, internships, and group projects, preparing them for professional careers or further studies in business and commerce."
+      },
+      "graphicDesign": {
+        "duration": "6 months",
+        "title": "Short Course Under ST & IT",
+        "description": "Advanced education in graphic design with specializations in visual communication and creative design.",
+        "detailedDescription": "Graphic Design focuses on visual communication, creative design, and digital media. Students explore branding, typography, illustration, and user-centered design through studio work, real-world projects, internships, and collaborative assignments, preparing them for professional careers or further studies in graphic design."
+      },
+      "eCommerce": {
+        "duration": "6 months",
+        "title": "Short Course Under ST & IT",
+        "description": "Advanced education in e-commerce with specializations in online business management and digital marketing.",
+        "detailedDescription": "E-Commerce focuses on online business, digital marketing, and the tools used to manage electronic transactions. Students learn how to establish and operate online stores, reach customers, and support business growth through practical projects and collaborative assignments."
+      },
+      "webDevelopment": {
+        "duration": "6 months",
+        "title": "Short Course Under ST & IT",
+        "description": "Advanced education in web development with specializations in front-end technologies and full-stack application development.",
+        "detailedDescription": "Web Development focuses on front-end and back-end programming, software engineering, and modern web technologies. Students learn HTML, CSS, JavaScript, frameworks, databases, and server-side development through practical projects, internships, and collaborative assignments, preparing them for careers in web development."
+      }
+    }
+  },
+  "admissionRequirements": {
+    "heading": "Admission Requirements",
+    "subtitle": "What you need to know before applying",
+    "qualification": {
+      "title": "Academic Qualification",
+      "description": "Minimum intermediate or equivalent qualification required for admission."
+    },
+    "documentation": {
+      "title": "Documentation",
+      "description": "Complete application form with required documents and certificates."
+    },
+    "deadline": {
+      "title": "Application Deadline",
+      "description": "Submit applications before the specified deadline for each semester."
+    }
+  }
+}

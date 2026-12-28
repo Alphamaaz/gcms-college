@@ -1,0 +1,122 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { useHomeTranslations } from "@/hooks/use-component-translations";
+
+// import footballImage from "@/assets/football-team.jpg";                    
+import volleyball from "@/assets/Footbal.jpeg";
+import cricketImage from "@/assets/GCMScricket.jpeg";
+// import badmintonImage from "@/assets/badminton-team.jpg";
+
+interface Sport {
+  name: string;
+  description: string;
+  image: string;
+}
+
+interface SportsSectionProps {
+  showAll?: boolean;
+  localized?: boolean;
+}
+
+const allSports: Sport[] = [
+  {
+    name: "Volleyball",
+    description:
+      "Volleyball is one of the most popular sports among students here. GCMS Ghallanai has participated in several district level volleyball tournaments, often finishing among the top teams.",
+    image: volleyball,
+  },
+  {
+    name: "Cricket",
+    description:
+      "The cricket team is one of the strongest at GCMS Ghallanai, frequently winning district tournaments and producing outstanding players.",
+    image: cricketImage,
+  },
+
+];
+
+export default function SportsSection({
+  showAll = false,
+  localized = false,
+}: SportsSectionProps) {
+  const { t, i18n } = useHomeTranslations();
+  const isUrdu = i18n.resolvedLanguage === "ur";
+  const sports = (showAll ? allSports : allSports.slice(0, 2)).map((sport) => {
+    if (!localized) {
+      return {
+        ...sport,
+        imageAlt: `${sport.name} team at GCMS Ghallanai`,
+      };
+    }
+
+    const key = sport.name.toLowerCase();
+    return {
+      ...sport,
+      name: t(`sports.cards.${key}.name`),
+      description: t(`sports.cards.${key}.description`),
+      imageAlt: t(`sports.cards.${key}.imageAlt`),
+    };
+  });
+
+  return (
+    <section
+      id="sports"
+      className="pt-12 pb-20 bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50"
+      dir={localized ? (isUrdu ? "rtl" : "ltr") : undefined}
+      lang={localized ? (isUrdu ? "ur" : "en") : undefined}
+    >
+      <div className="container mx-auto px-4">
+        {/* Title */}
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-bold text-slate-800 mb-6">
+            {localized ? t("sports.heading") : "Sports Activities at GCMS Ghallanai"}
+          </h2>
+          <p className="text-slate-600 text-xl max-w-2xl mx-auto leading-relaxed">
+            {localized
+              ? t("sports.subtitle")
+              : "Fostering physical excellence, discipline, and teamwork through competitive and recreational sports"}
+          </p>
+          <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-indigo-600 mx-auto mt-6"></div>
+        </div>
+
+        {/* Sports Cards */}
+        <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto mb-16">
+          {sports.map((sport, index) => (
+            <Card
+              key={index}
+              className="group bg-white border border-slate-200 rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl hover:border-blue-300 transition-all duration-300 transform hover:-translate-y-2"
+            >
+              <div className="relative overflow-hidden">
+                <img
+                  src={sport.image}
+                  alt={sport.imageAlt}
+                  className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold text-slate-800 mb-4">
+                  {sport.name}
+                </h3>
+                <p className="text-slate-600 leading-relaxed">
+                  {sport.description}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+
+        {/* Button - only show on home page */}
+        {!showAll && (
+          <div className="text-center">
+            <Link href="/sports">
+              <Button className="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-10 py-4 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                {localized ? t("sports.viewAll") : "View All Sports"}
+              </Button>
+            </Link>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}

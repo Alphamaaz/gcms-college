@@ -1,0 +1,22 @@
+{
+  "switchToEnglish": "Switch to English",
+  "switchToUrdu": "Switch to Urdu",
+  "urduLanguage": "Urdu",
+  "pageTitle": "Contact",
+  "pageSubtitle": "Get in touch with GCMS Ghallanai",
+  "location": {
+    "title": "Location",
+    "address": "Ghallanai, Khyber Pakhtunkhwa",
+    "country": "Pakistan"
+  },
+  "phone": {
+    "title": "Contact Number"
+  },
+  "email": {
+    "title": "Email Address"
+  },
+  "map": {
+    "heading": "Find Us",
+    "title": "GCMS Ghallanai Location"
+  }
+}

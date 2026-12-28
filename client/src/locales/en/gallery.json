@@ -1,0 +1,89 @@
+{
+  "switchToEnglish": "Switch to English",
+  "switchToUrdu": "Switch to Urdu",
+  "urduLanguage": "Urdu",
+  "home": {
+    "heading": "Gallery Highlights",
+    "subtitle": "Capturing memorable moments and achievements from our prestigious institution",
+    "imageTitle": "Annual Prize Distribution Ceremony",
+    "viewAll": "View Full Gallery",
+    "lightboxAlt": "Gallery image"
+  },
+  "page": {
+    "title": "Gallery",
+    "subtitle": "Capturing memorable moments at GCMS Ghallanai",
+    "categories": {
+      "academicEvents": {
+        "title": "Academic Events",
+        "images": {
+          "prizeDistribution": {
+            "alt": "Annual Prize Distribution Ceremony",
+            "description": "Students receiving awards at the annual ceremony"
+          },
+          "graduation": {
+            "alt": "Graduation Ceremony",
+            "description": "Graduates celebrating their achievements"
+          },
+          "conference": {
+            "alt": "Academic Conference",
+            "description": "Faculty and students at an academic conference"
+          },
+          "conferenceEvent": {
+            "alt": "Academic Conference",
+            "description": "Faculty and students at an academic conference"
+          },
+          "graduationEventOne": {
+            "alt": "Graduation Ceremony",
+            "description": "Graduates celebrating their achievements"
+          },
+          "graduationEventTwo": {
+            "alt": "Graduation Ceremony",
+            "description": "Graduates celebrating their achievements"
+          }
+        }
+      },
+      "sportsActivities": {
+        "title": "Sports Activities",
+        "images": {
+          "cricketMatch": {
+            "alt": "Cricket Match",
+            "description": "Cricket team during an inter-school tournament"
+          }
+        }
+      },
+      "campusLife": {
+        "title": "Campus Life",
+        "images": {
+          "campusView": {
+            "alt": "Campus View",
+            "description": "Beautiful view of our campus grounds"
+          },
+          "library": {
+            "alt": "Library",
+            "description": "Students studying in our well-equipped library"
+          },
+          "classroom": {
+            "alt": "Classroom",
+            "description": "Modern classroom facilities"
+          },
+          "campusTourOne": {
+            "alt": "Campus Tour",
+            "description": "Our campus tour"
+          },
+          "campusTourTwo": {
+            "alt": "Campus Tour",
+            "description": "Our campus tour"
+          }
+        }
+      }
+    }
+  },
+  "video": {
+    "heading": "Video Gallery",
+    "subtitle": "Watch our institutional highlights and events",
+    "annualFunction": {
+      "title": "Annual Function Highlights",
+      "description": "Best moments from our annual celebration"
+    }
+  }
+}

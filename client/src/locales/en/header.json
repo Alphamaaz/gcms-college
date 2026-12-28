@@ -1,0 +1,20 @@
+{
+  "announcementBar": {
+    "admissions": "Admissions open! GCMS Ghallanai offering BS Commerce, BS Computer Science, D.Com & FSc – Apply now.",
+    "examination": "FSc Computer Science Annual Examination-2025 in progress at GCMS Ghallanai.",
+    "contact": "Contact: 0924-290310 | Email: gcmsghallanai@gmail.com"
+  },
+  "navbar": {
+    "siteName": "GCMS Ghallanai",
+    "logoAlt": "GCMS Logo",
+    "links": {
+      "home": "Home",
+      "about": "About",
+      "faculty": "Faculty",
+      "programs": "Programs",
+      "sports": "Sports",
+      "gallery": "Gallery",
+      "contact": "Contact"
+    }
+  }
+}

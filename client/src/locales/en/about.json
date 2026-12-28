@@ -1,0 +1,37 @@
+{
+  "pageTitle": "About GCMS Ghallanai",
+  "pageSubtitle": "Learn more about GCMS Ghallanai",
+  "switchToEnglish": "Switch the About page to English",
+  "switchToUrdu": "Switch the About page to Urdu",
+  "urduLanguage": "Urdu",
+  "campusImageAlt": "GCMS Ghallanai Campus",
+  "description": {
+    "established": "<strong>Government College of Management Sciences Ghallanai</strong> was established in <strong>1978</strong> in response to the growing demand for commercial education. Over time, public awareness of the importance of this field increased remarkably. The college was later upgraded in <strong>2004</strong> by the then Governor of Khyber Pakhtunkhwa, (Late) Lt. Gen. (Retd.) Syed Iftikhar Hussain Shah, with the introduction of <strong>BBA (Hons)</strong> and <strong>BIT (Hons)</strong> programs.",
+    "improvements": "Under the dynamic leadership of <strong>Dr. Wajahat Hussain</strong>, who took charge as Principal in <strong>January 2025</strong>, the college has seen significant improvements. He has successfully addressed many long-standing issues by ensuring a fresh and clean water supply through two new connections, installing <strong>two modern water filtration systems</strong>, and fully functionalizing bathrooms and the sanitary system. The <strong>hostel has been made operational</strong>, and the college now receives <strong>uninterrupted electricity</strong> through a new express line, effectively resolving the previous power issues.",
+    "facilities": "The college campus features a mosque, two green lawns, a spacious hall for co-curricular activities, and a large playground. It also houses <strong>three computer laboratories</strong>, <strong>two digital classrooms</strong>, and <strong>two advanced solar systems (9 KV and 5 KV)</strong>. As a true disciplinarian and reformer, <strong>Dr. Wajahat Hussain</strong> continues to promote <strong>academic excellence, discipline</strong>, and a clean, functional learning environment for all."
+  },
+  "mission": {
+    "title": "Our Mission",
+    "description": "To equip students with the knowledge and skills in management, accounting, finance, and economics through quality teaching and research, enabling them to address global, national, and local challenges effectively."
+  },
+  "vision": {
+    "title": "Our Vision",
+    "description": "To be a leading institution in Commerce and Management Sciences, contributing to the socio-economic development of the community through excellence in education, research, and the management of industrial and commercial activities."
+  },
+  "values": {
+    "title": "Our Values",
+    "subtitle": "The principles that guide everything we do",
+    "excellence": {
+      "title": "Excellence",
+      "description": "We strive for the highest standards in education and student development."
+    },
+    "integrity": {
+      "title": "Integrity",
+      "description": "We maintain the highest ethical standards in all our interactions."
+    },
+    "innovation": {
+      "title": "Innovation",
+      "description": "We embrace new ideas and approaches to enhance learning experiences."
+    }
+  }
+}

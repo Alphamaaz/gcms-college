@@ -1,0 +1,160 @@
+{
+  "switchToEnglish": "Switch to English",
+  "switchToUrdu": "Switch to Urdu",
+  "urduLanguage": "Urdu",
+  "pageTitle": "Our Faculty",
+  "pageSubtitle": "Meet our dedicated educators and mentors at GCMS Ghallanai",
+  "viewProfile": "View Profile",
+  "departments": {
+    "heading": "Our Departments",
+    "subtitle": "Academic divisions led by experienced professionals",
+    "headLabel": "Department Head",
+    "items": {
+      "commerce": {
+        "name": "Commerce Department",
+        "head": "Muhammad Farooq",
+        "description": "Leading experts in commerce and business studies"
+      },
+      "computerSciences": {
+        "name": "Computer Sciences",
+        "head": "Saz Wali Khan",
+        "description": "Experienced faculty in management and administration"
+      },
+      "english": {
+        "name": "English Department",
+        "head": "Shahab Uddin",
+        "description": "Literature experts and language specialists"
+      }
+    }
+  },
+  "achievements": {
+    "heading": "Faculty Achievements",
+    "subtitle": "Recognition that showcases our commitment to excellence",
+    "publicationsHeading": "Research Publications",
+    "publications": "Our faculty has published more than <strong>25 research papers</strong> in national and international journals.",
+    "awardsHeading": "Academic Awards",
+    "awards": "Multiple faculty members have received <strong>excellence awards</strong> for outstanding teaching contributions."
+  },
+  "profile": {
+    "notFound": "Faculty Not Found",
+    "notFoundDescription": "The faculty member you're looking for doesn't exist or may have been moved.",
+    "back": "Back to Faculty",
+    "biography": "Biography",
+    "education": "Education"
+  },
+  "members": {
+    "saz-wali-khan": {
+      "name": "Saz Wali Khan",
+      "position": "Assistant Professor",
+      "qualification": "Master in Commerce",
+      "department": "Coordinator BS (Computer Science)",
+      "experience": "18 Years",
+      "bio": "Saz Wali Khan serves as an Assistant Professor in the Commerce Department with 18 years of teaching experience. Holding a Master in Commerce, he specializes in Accounting, Finance, and Business Management, focusing on developing students’ professional skills and analytical thinking.",
+      "education": ["Master in Commerce"]
+    },
+    "hidayat-ullah": {
+      "name": "Dr. Hidayat Ullah",
+      "position": "Lecturer, Controller of Examinations, Coordinator for FSc CS",
+      "qualification": "PhD Mathematics",
+      "department": "Mathematics Department",
+      "experience": "8 Years",
+      "bio": "Dr. Hidayat Ullah is a Lecturer and Controller of Examinations in the Mathematics Department. With a PhD in Mathematics and 8 years of experience, he specializes in Pure Mathematics, has 18 international research publications, and is committed to supporting students through high-quality teaching and academic guidance.",
+      "education": ["PhD Mathematics - University of Peshawar"]
+    },
+    "muhammad-farooq": {
+      "name": "Muhammad Farooq",
+      "position": "Lecturer /Incharge - Biometric & MIS , Coordinator (BS Commerce)",
+      "qualification": "MS Management Sciences",
+      "department": "Management Sciences",
+      "experience": "5 Years",
+      "bio": "Muhammad Farooq is a Lecturer / Incharge - Biometric & MIS in Management Sciences with 2 years of teaching experience and he has 2 years experience of Independent Monitoring Unit Education department. Holding an MS in Management Sciences, he focuses on Strategic Management, Organizational Behavior, and Project Management, emphasizing practical learning and leadership development.",
+      "education": ["MS Management Sciences"]
+    },
+    "wahid-gul": {
+      "name": "Wahid Gul",
+      "position": "Assistant Professor",
+      "qualification": "M.Sc in Mathematics",
+      "department": "Mathematics Department",
+      "experience": "13 Years",
+      "bio": "Wahid Gul is an Assistant Professor in the Mathematics Department with 13 years of academic experience. He holds an M.Sc in Mathematics and specializes in Applied Mathematics, Algebra, and Mathematical Analysis, guiding students to achieve excellence in mathematical studies.",
+      "education": ["M.Sc Mathematics"]
+    },
+    "muhammad-iqbal": {
+      "name": "Muhammad Iqbal",
+      "position": "Assistant Professor",
+      "qualification": "MS in Finance & Accounting",
+      "department": "Commerce Department",
+      "experience": "11 Years",
+      "bio": "Muhammad Iqbal is an Assistant Professor in the Commerce Department with over 11 years of teaching and research experience. He holds an MS in Finance & Accounting from NUML University and specializes in Commerce, Business Studies, and Accounting, fostering academic excellence and student development.",
+      "education": ["MS in Finance & Accounting - NUML University"]
+    },
+    "anwar-shah": {
+      "name": "Anwar Shah",
+      "position": "Lecturer/Chief Proctor/Co-Ordinator D.Com",
+      "qualification": "MBA & M.Sc Economics",
+      "department": "Commerce Department",
+      "experience": "2 Years",
+      "bio": "Anwar Shah is a Lecturer in the Commerce Department with over 2 years of experience. He holds an MBA and M.Sc in Economics and specializes in Education and Curriculum Development, making significant contributions to education reforms and innovative learning programs.",
+      "education": ["PhD Education"]
+    },
+    "altaf-hussain": {
+      "name": "Altaf Hussain",
+      "position": "Assistant Professor",
+      "qualification": "Master of Computer Science",
+      "department": "",
+      "experience": "17 Years",
+      "bio": "Altaf Hussain is an Assistant Professor of Sciences and serves as Coordinator of Computer Science. With 17 years of experience, he holds an MSc in Computer Science and specializes in Human Resource Management and Organizational Studies, focusing on mentoring students and fostering a dynamic learning environment.",
+      "education": ["MSc Computer Science"]
+    },
+    "israr-ahmad": {
+      "name": "Israr Ahmad",
+      "position": "Assistant Professor (BPS-18)",
+      "qualification": "M.Com/MS/DIT/B.Ed",
+      "department": "Commerce / Management Sciences Department",
+      "experience": "20 Years",
+      "bio": "Israr Ahmad is an Assistant Professor (BPS-18) with 20 years of teaching experience in Commerce and Management Sciences. He holds an M.Com from the University of Peshawar, an MS in Management Sciences, a DIT from KPK BT & CE Hayatabad Peshawar, and a B.Ed from Allama Iqbal Open University Islamabad. He has served in academic and administrative roles, including Students Scholarships In-charge, Students Coordinator, and liaison with Peshawar University, BISE Peshawar, and BT & CE KPK. His specializations include Human Resource Management and Organizational Studies. He is committed to academic excellence and student development through mentorship and leadership.",
+      "education": [
+        "M.Com - University of Peshawar",
+        "MS in Management Sciences",
+        "DIT - KPK BT & CE Hayatabad Peshawar",
+        "B.Ed - AIOU Islamabad"
+      ]
+    },
+    "zeenat-shah": {
+      "name": "Zeenat Shah",
+      "position": "Assistant Professor",
+      "qualification": "Master in Commerce",
+      "department": "Commerce Department",
+      "experience": "16 Years",
+      "bio": "Zeenat Shah is an Assistant Professor at the Government College of Management Sciences Ghallanai, District Mohmand. With 16 years of teaching experience, Zeenat holds a Master in Commerce from Quaid-e-Azam College of Commerce, University of Peshawar. Zeenat has served in the Higher Education Department KP and specializes in Organizational Studies, with a commitment to academic excellence and student guidance.",
+      "education": ["Master in Commerce - Quaid-e-Azam College of Commerce, University of Peshawar"]
+    },
+    "naeem-nasir": {
+      "name": "Naeem Nasir",
+      "position": "Lecturer",
+      "qualification": "M.A/M.Phil Urdu",
+      "department": "Urdu / Humanities Department",
+      "experience": "7 Years",
+      "bio": "Naeem Nasir is a Lecturer at the Government College of Management Sciences Ghallanai, District Mohmand. He holds an M.A. in Urdu from Islamia University Peshawar and an M.Phil from Qurtuba University, Hayatabad, Peshawar. With 7 years of experience in the Higher Education Department KP, he is dedicated to teaching, academic guidance, and creating a productive learning environment.",
+      "education": [
+        "M.A Urdu - Islamia University Peshawar",
+        "M.Phil - Qurtuba University Hayatabad Peshawar"
+      ]
+    },
+    "mustafa": {
+      "name": "Mustafa",
+      "position": "Lecturer",
+      "qualification": "M.Phil / MSc / M.Ed / B.Ed / DIT",
+      "department": "Statistics Department (BPS-17)",
+      "experience": "2 Years",
+      "bio": "Mustafa is a Lecturer in the Statistics Department at the Government College of Management Sciences Ghallanai, District Mohmand. He holds an M.Phil from the National College of Business Administration & Economics (NCBA&E), Lahore, an MSc in Statistics from the University of Peshawar, an M.Ed from the University of Peshawar, a B.Ed from Allama Iqbal Open University, Islamabad (AIOU), and a DIT from KPK TTB, Gulbahar. With 2 years of teaching experience, he is committed to academic excellence, student guidance, and fostering a supportive learning environment.",
+      "education": [
+        "M.Phil - National College of Business Administration & Economics (NCBA&E), Lahore",
+        "MSc in Statistics - University of Peshawar",
+        "M.Ed - University of Peshawar",
+        "B.Ed - Allama Iqbal Open University, Islamabad (AIOU)",
+        "DIT - KPK TTB, Gulbahar"
+      ]
+    }
+  }
+}

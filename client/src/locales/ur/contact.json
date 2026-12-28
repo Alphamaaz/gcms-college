@@ -1,0 +1,22 @@
+{
+  "switchToEnglish": "انگریزی میں تبدیل کریں",
+  "switchToUrdu": "اردو میں تبدیل کریں",
+  "urduLanguage": "اردو",
+  "pageTitle": "رابطہ",
+  "pageSubtitle": "جی سی ایم ایس غلنئی سے رابطہ کریں",
+  "location": {
+    "title": "مقام",
+    "address": "غلنئی، خیبر پختونخوا",
+    "country": "پاکستان"
+  },
+  "phone": {
+    "title": "رابطہ نمبر"
+  },
+  "email": {
+    "title": "ای میل پتہ"
+  },
+  "map": {
+    "heading": "ہمیں تلاش کریں",
+    "title": "جی سی ایم ایس غلنئی کا مقام"
+  }
+}
